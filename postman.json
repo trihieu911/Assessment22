@@ -1,0 +1,79 @@
+{
+	"info": {
+		"_postman_id": "6c34f827-2c1e-40b8-ab37-59686c74614c",
+		"name": "Weather API",
+		"schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+		"_exporter_id": "2089838"
+	},
+	"item": [
+		{
+			"name": "Product_weather",
+			"request": {
+				"auth": {
+					"type": "oauth2",
+					"oauth2": [
+						{
+							"key": "clientSecret",
+							"value": "fcfff578-181e-11ee-be56-0242ac120002",
+							"type": "string"
+						},
+						{
+							"key": "clientId",
+							"value": "1tnvd40m",
+							"type": "string"
+						},
+						{
+							"key": "scope",
+							"value": "read",
+							"type": "string"
+						},
+						{
+							"key": "client_authentication",
+							"value": "body",
+							"type": "string"
+						},
+						{
+							"key": "accessTokenUrl",
+							"value": "https://g1qerxytgd.execute-api.us-east-1.amazonaws.com/dev/oauth2/token",
+							"type": "string"
+						},
+						{
+							"key": "grant_type",
+							"value": "client_credentials",
+							"type": "string"
+						},
+						{
+							"key": "tokenName",
+							"value": "jwttoken",
+							"type": "string"
+						},
+						{
+							"key": "addTokenTo",
+							"value": "header",
+							"type": "string"
+						}
+					]
+				},
+				"method": "GET",
+				"header": [],
+				"url": {
+					"raw": "https://4nm4uo4a02.execute-api.us-east-1.amazonaws.com/prod/weather/",
+					"protocol": "https",
+					"host": [
+						"4nm4uo4a02",
+						"execute-api",
+						"us-east-1",
+						"amazonaws",
+						"com"
+					],
+					"path": [
+						"prod",
+						"weather",
+						""
+					]
+				}
+			},
+			"response": []
+		}
+	]
+}

@@ -1,0 +1,14 @@
+## The TOPO 
+### Client → API Gateway → VPC Link → NLB → Kubernetes Service → Pods
+
+### The AWS Load Balancer Controller must be installed. Order;
+##### Automatic NLB/ALB provisioning
+##### Internal/external LB control via annotations
+#####Automatic ingress traffic routing to the appropriate service
+
+ heml install aws-load-balancer-controller \
+  --namespace kube-system \
+  --set clusterName=your-cluster-name \
+  --set serviceAccount.create=false \
+  --set serviceAccount.name=aws-load-balancer-controller
+
